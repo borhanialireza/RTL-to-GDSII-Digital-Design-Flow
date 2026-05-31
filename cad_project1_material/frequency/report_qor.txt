@@ -1,0 +1,64 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'pairing' contains 1 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : qor
+Design : pairing
+Version: C-2009.06-SP5
+Date   : Fri Nov 30 14:55:36 2018
+****************************************
+
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:              14.00
+  Critical Path Length:          9.58
+  Critical Path Slack:           0.00
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:        170
+  Hierarchical Port Count:       3164
+  Leaf Cell Count:              13989
+  Buf/Inv Cell Count:            2840
+  CT Buf/Inv Cell Count:            0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:   306238.365288
+  Noncombinational Area:
+                        189045.969418
+  Net Area:            8819857.911743
+  -----------------------------------
+  Cell Area:            495284.334705
+  Design Area:         9315142.246449
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         17016
+  Nets With Violations:             0
+  -----------------------------------
+
+
+  Hostname: ICICVM.lab.edu
+
+  Compile CPU Statistics
+  -----------------------------------
+  Resource Sharing:             35.39
+  Logic Optimization:          122.49
+  Mapping Optimization:        280.20
+  -----------------------------------
+  Overall Compile Time:        466.39
+
+1

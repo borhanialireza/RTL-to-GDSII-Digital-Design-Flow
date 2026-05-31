@@ -1,0 +1,24 @@
+ 
+****************************************
+Report : area
+Design : pairing
+Version: C-2009.06-SP5
+Date   : Thu Nov 29 20:48:26 2018
+****************************************
+
+Library(s) Used:
+
+    slow (File: /home/cad/TECH/SC_TSMC180/sc/synopsys/slow.db)
+
+Number of ports:               15
+Number of nets:               254
+Number of cells:              197
+Number of references:           9
+
+Combinational area:       267123.227116
+Noncombinational area:    187685.471764
+Net Interconnect area:    8659510.400757
+
+Total cell area:          454808.698880
+Total area:               9114319.099637
+1

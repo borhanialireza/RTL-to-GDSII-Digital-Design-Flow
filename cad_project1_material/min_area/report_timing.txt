@@ -1,0 +1,67 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : pairing
+Version: C-2009.06-SP5
+Date   : Thu Nov 29 20:46:07 2018
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: slow   Library: slow
+Wire Load Model Mode: top
+
+  Startpoint: tiny0/fsm0/state_reg[5]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tiny0/ram0/mem_reg[4][8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  pairing            tsmc18_wl40           slow
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  tiny0/fsm0/state_reg[5]/CK (DFFX1)       0.00 #     0.00 r
+  tiny0/fsm0/state_reg[5]/Q (DFFX1)        1.92       1.92 r
+  tiny0/fsm0/U24/Y (NOR3X4)                0.57       2.49 f
+  tiny0/fsm0/U3/Y (CLKINVX4)               0.22       2.71 r
+  tiny0/fsm0/U16/Y (OR4X2)                 0.32       3.03 r
+  tiny0/fsm0/U120/Y (CLKINVX3)             0.84       3.87 f
+  tiny0/fsm0/U19/Y (AOI22XL)               1.12       4.99 r
+  tiny0/fsm0/U6/Y (CLKINVX3)               1.45       6.44 f
+  tiny0/fsm0/ram_b_addr[0] (FSM)           0.00       6.44 f
+  tiny0/ram0/b_addr[0] (ram)               0.00       6.44 f
+  tiny0/ram0/U135/Y (INVX1)                1.77       8.20 r
+  tiny0/ram0/U1609/Y (AND3X2)              1.49       9.69 r
+  tiny0/ram0/U278/Y (AND3X1)               1.25      10.94 r
+  tiny0/ram0/U1333/Y (INVX1)               1.10      12.04 f
+  tiny0/ram0/U358/Y (OAI31X1)              0.67      12.70 r
+  tiny0/ram0/U1490/Y (INVX1)               0.73      13.44 f
+  tiny0/ram0/U235/Y (INVX4)                1.99      15.42 r
+  tiny0/ram0/U261/Y (AND2X2)               0.79      16.21 r
+  tiny0/ram0/U233/Y (CLKINVX3)             2.11      18.31 f
+  tiny0/ram0/U2006/Y (OAI222XL)            1.47      19.79 r
+  tiny0/ram0/mem_reg[4][8]/D (DFFX1)       0.00      19.79 r
+  data arrival time                                  19.79
+
+  clock clk (rise edge)                   20.00      20.00
+  clock network delay (ideal)              0.00      20.00
+  tiny0/ram0/mem_reg[4][8]/CK (DFFX1)      0.00      20.00 r
+  library setup time                      -0.21      19.79
+  data required time                                 19.79
+  -----------------------------------------------------------
+  data required time                                 19.79
+  data arrival time                                 -19.79
+  -----------------------------------------------------------
+  slack (MET)                                         0.00
+
+
+1
